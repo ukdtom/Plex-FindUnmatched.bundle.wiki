@@ -4,3 +4,5 @@ This plugin will allow you to scan your medias, and report medias missing from t
 
 To install, look [here](https://github.com/ukdtom/Plex-FindUnmatched/wiki/Install)
 
+To see outstanding issues, or add a bug or enhancement request, look [here](https://github.com/ukdtom/Plex-FindUnmatched/issues?state=open)
+
