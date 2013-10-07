@@ -1,0 +1,6 @@
+Welcome to the FindUnmatched plugin for [Plex Media Server](http://plexapp.com/)
+
+This plugin will allow you to scan your medias, and report medias missing from the database, but present in the filesystem
+
+To install, look [here](https://github.com/ukdtom/Plex-FindUnmatched/wiki/Install)
+
