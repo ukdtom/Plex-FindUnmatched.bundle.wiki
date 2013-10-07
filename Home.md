@@ -4,7 +4,7 @@ To install this, either click on the "Download ZIP" button to the right of the m
 
 Extract zip, and copy it to your Plex Server at the following location:
 
-<Plex Server Install Directory>\Library\Plex Media Server\Plug-ins, so all the files from this download ends up in a directory named "Plex-FindUnmatched"
+<Plex Server Install Directory>\Library\Plex Media Server\Plug-ins, so all the files from this download ends up in a directory named "Plex-FindUnmatched.bundle"
 
 Then restart your Plex Server, and look under Channels, where you should be able to find a new channel
 
