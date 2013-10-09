@@ -6,3 +6,15 @@ To install, look [here](https://github.com/ukdtom/Plex-FindUnmatched/wiki/Instal
 
 To see outstanding issues, or add a bug or enhancement request, look [here](https://github.com/ukdtom/Plex-FindUnmatched/issues?state=open)
 
+Currently, the result is only present in either the console, or in the log found here:
+
+`<Plex Install Directory>/Library/Plex Media Server/Logs/PMS Plugin Logs/com.plexapp.plugins.findUnmatch.log`
+
+Go to the end of it, and find the results between the lines 
+
+"*********************** The END RESULT Start *****************"
+
+and
+
+"*********************** The END RESULT End *****************"
+
