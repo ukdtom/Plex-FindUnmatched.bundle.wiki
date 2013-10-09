@@ -1,4 +1,6 @@
-To install this, either click on the "Download ZIP" button to the right of the main screen
+To install this, either fork it, and use it, (and hopefully contribute with some code), or....
+
+click on the "Download ZIP" button to the right of the main screen
 
 Extract zip, and copy it to your Plex Server at the following location:
 
