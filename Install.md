@@ -9,3 +9,5 @@ Extract zip, and copy it to your Plex Server at the following location:
 Then restart your Plex Server, and look under Channels, where you should be able to find a new channel
 (Might have to wait some time before it shows, if running on a slow PMS server, aka an ARM based one)
 
+[Back](https://github.com/ukdtom/Plex-FindUnmatched/wiki)
+
