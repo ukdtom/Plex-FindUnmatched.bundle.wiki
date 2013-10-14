@@ -6,6 +6,7 @@ USE AT OWN RISK !!!!
 
 Also, if using this plug-in, you'll have to buy a beer to one of the developers if you ever run into him/her
 
+[back](https://github.com/ukdtom/Plex-FindUnmatched/wiki)
 
 
  
