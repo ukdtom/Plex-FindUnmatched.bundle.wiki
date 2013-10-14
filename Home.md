@@ -6,3 +6,5 @@ To install, look [here](https://github.com/ukdtom/Plex-FindUnmatched/wiki/Instal
 
 To see outstanding issues, or add a bug or enhancement request, look [here](https://github.com/ukdtom/Plex-FindUnmatched/issues?state=open)
 
+To see the license for this plug-in, look here: [License](https://github.com/ukdtom/Plex-FindUnmatched/wiki/License)
+
