@@ -1,6 +1,6 @@
 This plug-in is licensed as Beer-Ware.
 
-Meaning, that you can do whatever you want to with it, as long as neither me, or other developers that participate in this project in no way is help responsible for anything....
+Meaning, that you can do whatever you want to with it, as long as neither me, or other developers that participate in this project in no way is held responsible for anything....
 
 USE AT OWN RISK !!!!
 
