@@ -8,5 +8,5 @@ To see outstanding issues, or add a bug or enhancement request, look [here](http
 
 To see the license for this plug-in, look here: [License](https://github.com/ukdtom/Plex-FindUnmatched/wiki/License)
 
-To check out Addon's to this, look here: [AddOns](https://github.com/ukdtom/Plex-FindUnmatched/wiki/_preview)
+To check out Addon's to this, look here: [AddOns](https://github.com/ukdtom/Plex-FindUnmatched/wiki/AddOns)
 
