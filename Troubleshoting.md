@@ -1,4 +1,4 @@
-If you create an issue here, I might ask you for a log from the plug-in
+If you create an issue here, we might ask you for a log from the plug-in
 
 To locate the log, look here:
 
