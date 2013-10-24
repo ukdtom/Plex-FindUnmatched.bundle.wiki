@@ -10,3 +10,6 @@ To see the license for this plug-in, look here: [License](https://github.com/ukd
 
 To check out Addon's to this, look here: [AddOns](https://github.com/ukdtom/Plex-FindUnmatched/wiki/AddOns)
 
+Troubleshooting, look here: [https://github.com/ukdtom/Plex-FindUnmatched/wiki/Troubleshoting](https://github.com/ukdtom/Plex-FindUnmatched/wiki/Troubleshoting)
+
+
