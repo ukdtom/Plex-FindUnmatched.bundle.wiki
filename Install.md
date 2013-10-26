@@ -1,6 +1,6 @@
 To install this, either fork it, and use it, (and hopefully contribute with some code), or....
 
-click on the "Download ZIP" button to the right of the main screen
+click on the ["Download ZIP" button](https://github.com/ukdtom/Plex-FindUnmatched/archive/master.zip) to the right of the main screen
 
 Extract zip, and copy it to your Plex Server at the following location:
 
