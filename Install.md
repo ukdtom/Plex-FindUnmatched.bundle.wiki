@@ -9,5 +9,10 @@ Extract zip, and copy it to your Plex Server at the following location:
 Then restart your Plex Server, and look under Channels, where you should be able to find a new channel
 (Might have to wait some time before it shows, if running on a slow PMS server, aka an ARM based one)
 
+Note that it's strongly recommended, that you run an optimize of your database before running this plug-in, in order to make it faster, as well as to avoid a timeout when scanning the database.
+
+To optimize, on the main page of the web-manager, select @ the upper right the button named "more"
+
+
 [Back](https://github.com/ukdtom/Plex-FindUnmatched/wiki)
 
