@@ -11,7 +11,7 @@ Then restart your Plex Server, and look under Channels, where you should be able
 
 Note that it's strongly recommended, that you run an optimize of your database before running this plug-in, in order to make it faster, as well as to avoid a timeout when scanning the database.
 
-To optimize, on the main page of the web-manager, select @ the upper right the button named "more"
+To optimize, on the main page of the web-manager, select @ the upper right the button named "More"
 
 
 [Back](https://github.com/ukdtom/Plex-FindUnmatched/wiki)
