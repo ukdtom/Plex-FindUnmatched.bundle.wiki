@@ -6,7 +6,7 @@ Extract zip, and copy it to your Plex Server at the following location:
 
 `<Plex Server Install Directory>\Library\Plex Media Server\Plug-ins`, so all the files from this download ends up in a directory named "Plex-FindUnmatched.bundle"
 
-Then restart your Plex Server, and look under Channels, where you should be able to find a new channel
+Then restart your Plex Server, and look under Channels (Under Applications if running from a Samsung device), where you should be able to find a new channel
 (Might have to wait some time before it shows, if running on a slow PMS server, aka an ARM based one)
 
 Note that it's strongly recommended, that you run an optimize of your database before running this plug-in, in order to make it faster, as well as to avoid a timeout when scanning the database.
