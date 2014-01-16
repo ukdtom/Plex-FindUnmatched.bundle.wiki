@@ -2,7 +2,7 @@ If you create an issue here, we might ask you for a log from the plug-in
 
 To locate the log, look here:
 
-[PMS Logs](http://wiki.plexapp.com/index.php/PlexNine_PMS_TipsTricks#Plex_Log_Files)
+[PMS Logs](https://plexapp.zendesk.com/hc/en-us/articles/200250417-Log-File-Locations)
 
 Then locate the ones named : "com.plexapp.plugins.findUnmatch.log" and could also be followed by a .number
 
