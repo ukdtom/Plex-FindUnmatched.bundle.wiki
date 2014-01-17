@@ -1,5 +1,7 @@
 To install this, either fork it, and use it, (and hopefully contribute with some code), or....
 
+Use the [UnSupported AppStore](https://forums.plex.tv/index.php/topic/25523-unsupported-appstore/) or
+
 click on the ["Download ZIP" button](https://github.com/ukdtom/Plex-FindUnmatched/archive/master.zip) to the right of the main screen
 
 Extract zip, and copy it to your Plex Server at the following location:
