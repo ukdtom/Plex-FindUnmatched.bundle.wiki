@@ -6,7 +6,7 @@ To locate the log, look here:
 
 Then locate the ones named : "com.plexapp.plugins.findUnmatch.log" and could also be followed by a .number
 
-Logs can be provided to me publicly here, or if private is preferred, by [Plex forums](http://forums.plexapp.com/), where my ID is [dane22](http://forums.plexapp.com/index.php/user/93609-dane22/)
+Logs can be provided to me publicly here, or if private is preferred, by [Plex forums](http://forums.plex.tv/), where my ID is [dane22](http://forums.plex.tv/profile/dane22)
 
 
 [back](https://github.com/ukdtom/Plex-FindUnmatched/wiki)
